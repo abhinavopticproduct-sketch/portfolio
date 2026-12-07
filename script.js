@@ -1,11 +1,13 @@
 import { renderPortfolioSections, initInteractiveUI } from "./js/ui.js";
 import { initAnimations } from "./js/animations.js";
 import { initGitHubSection } from "./js/github.js";
+import { initAssistant } from "./js/assistant.js";
 
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Render all verified sections immediately (zero layout shift)
   renderPortfolioSections();
   initInteractiveUI();
+  initAssistant();
   initAnimations();
 
   // Support clean deep-link routes (/about, /skills, /projects, /experience, /contact)

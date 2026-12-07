@@ -78,6 +78,10 @@ export const SKILL_GROUPS = [
       "Recharts",
       "Lenis",
       "XAMPP / Apache",
+      "AI Prompt Engineering",
+      "AI-Assisted Prototyping",
+      "Microsoft Word, Excel & PowerPoint",
+      "Microsoft Outlook",
     ],
   },
   {
@@ -90,8 +94,11 @@ export const SKILL_GROUPS = [
       "Adobe Photoshop CC",
       "Adobe Illustrator CC",
       "Adobe InDesign CC",
+      "Video Editing",
       "Technical SEO (HubSpot Certified)",
       "Digital Marketing",
+      "Social Media Marketing",
+      "Online Marketing Strategy",
     ],
   },
 ];
@@ -293,11 +300,18 @@ export const TIMELINE_ITEMS = [
       "Completed an on-site/collaborative internship from 24 August 2025 to 10 December 2025. Applied technical fundamentals to real team deliverables, met production deadlines, and earned both a Certificate of Completion and a Mentor's Recommendation Letter from CTO Suman Dhital.",
   },
   {
-    period: "Ongoing",
-    role: "Bachelor of Computer Applications (BCA)",
-    organization: "Undergraduate Studies · Nepal",
+    period: "2021 — 2026",
+    role: "Bachelor of Computer Applications (BCA) Graduate",
+    organization: "Tribhuvan University · Nepal",
     summary:
-      "Building a strong academic foundation in software engineering, data structures, relational databases, web technologies, and application design alongside practical full-stack projects.",
+      "Completed a bachelor's degree in computer applications, building a foundation in software engineering, data structures, relational databases, web technologies, and application design alongside practical full-stack projects.",
+  },
+  {
+    period: "Nov 2026",
+    role: "Mastering AI with Effective Prompt Engineering",
+    organization: "National Academy of Vocational Training (NAVT)",
+    summary:
+      "Completed professional training in effective prompt engineering, supporting AI-assisted development, rapid prototyping, and content workflows with output verification.",
   },
   {
     period: "Dec 2025 — Jan 2027",
