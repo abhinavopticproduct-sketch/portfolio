@@ -443,6 +443,21 @@ code {
   gap: 0.6rem;
 }
 
+@media (max-width: 480px) {
+  .navbar {
+    gap: 0.5rem;
+    padding: 0.5rem 0.65rem;
+  }
+
+  .nav-actions {
+    gap: 0.35rem;
+  }
+
+  .brand-text {
+    font-size: 1.05rem;
+  }
+}
+
 .nav-icon-btn {
   width: 38px;
   height: 38px;
@@ -734,6 +749,19 @@ code {
   font-weight: 800;
   letter-spacing: -0.025em;
   margin-bottom: 1.35rem;
+}
+
+@media (max-width: 480px) {
+  .hero-headline {
+    font-size: 1.15rem;
+    letter-spacing: 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-headline {
+    font-size: 1rem;
+  }
 }
 
 .line-wrap {
@@ -1533,6 +1561,16 @@ code {
   font-weight: 800;
   letter-spacing: -0.03em;
   max-width: 980px;
+}
+
+@media (max-width: 480px) {
+  .contact-oversized {
+    max-width: 100%;
+    font-size: 1.8rem;
+    line-height: 1.1;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+  }
 }
 
 .contact-grid {
