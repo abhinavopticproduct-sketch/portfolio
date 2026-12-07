@@ -1,216 +1,521 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of a BCA Student, Digital Marketer, and Sales Expert.">
-    <title>Abhinav Bhattarai | Portfolio</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhinav Bhattarai — Full Stack Developer &amp; Designer | Kathmandu, Nepal</title>
+  <meta name="description" content="Portfolio of Abhinav Bhattarai, a Full Stack Developer and Designer based in Kathmandu, Nepal. Building responsive web applications, interactive digital experiences, and thoughtful interfaces.">
+  <meta name="author" content="Abhinav Bhattarai">
+  <meta name="theme-color" content="#07070c">
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+  <!-- Open Graph / Social Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abhinav Bhattarai — Full Stack Developer &amp; Designer">
+  <meta property="og:description" content="Developer by logic. Designer by imagination. Explore full-stack applications, interactive experiences, and verified engineering work by Abhinav Bhattarai in Kathmandu, Nepal.">
+  <meta property="og:image" content="assets/images/abhinav-portrait.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Abhinav Bhattarai — Full Stack Developer &amp; Designer">
+  <meta name="twitter:description" content="Developer by logic. Designer by imagination. Full Stack Developer &amp; Designer based in Kathmandu, Nepal.">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/images/abhinav-portrait.jpg">
 
-    <!-- Font Awesome (for icons) -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Typography: Syne (Display) + Plus Jakarta Sans (Body/UI) + JetBrains Mono (Technical) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
 </head>
 
 <body>
-    <!-- Custom Cursor -->
-    <div class="cursor"></div>
-    <div class="cursor-follower"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="logo">ABHINAV<span class="dot">.</span></div>
-        <ul class="nav-links">
-            <li><a href="#hero">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Work</a></li>
-            <li><a href="#certifications">Certifications</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <div class="hamburger">
-            <div class="line"></div>
-            <div class="line"></div>
-            <div class="line"></div>
-        </div>
+  <!-- Custom Desktop Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Subtle Ambient Grain & Grid Backdrop -->
+  <div class="ambient-backdrop" aria-hidden="true"></div>
+
+  <!-- Floating Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar" aria-label="Primary Navigation">
+      <a href="#hero" class="brand-logo" aria-label="Abhinav Bhattarai Home">
+        <span class="brand-text">ABHINAV<span class="brand-dot">.</span></span>
+      </a>
+
+      <div class="nav-pill" role="menubar">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <a href="#about" class="nav-link" data-section="about" role="menuitem">About</a>
+        <a href="#skills" class="nav-link" data-section="skills" role="menuitem">Skills</a>
+        <a href="#projects" class="nav-link" data-section="projects" role="menuitem">Projects</a>
+        <a href="#experience" class="nav-link" data-section="experience" role="menuitem">Experience</a>
+        <a href="#contact" class="nav-link" data-section="contact" role="menuitem">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <a href="https://github.com/abhinavopticproduct-sketch" target="_blank" rel="noopener noreferrer" class="nav-icon-btn" aria-label="GitHub Profile">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+            <path d="M9 18c-4.51 2-5-2-7-2"/>
+          </svg>
+        </a>
+        <a href="#contact" class="nav-cta magnetic-btn" data-magnetic="0.22">Let's Talk</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
     </nav>
+  </header>
 
-    <main>
-        <!-- Hero Section -->
-        <section id="hero" class="hero-section">
-            <div class="hero-content">
-                <h1 class="hero-title">
-                    <span class="block">I am</span>
-                    <span class="block gradient-text">Abhinav Bhattarai</span>
-                </h1>
-                <p class="hero-subtitle">Web Developer | Visual Artist | Creative Writer<br>Based in Nepal</p>
-                <div class="cta-group">
-                    <a href="#contact" class="btn primary-btn">Contact Me</a>
-                    <a href="#projects" class="btn secondary-btn">View My Work</a>
-                </div>
-            </div>
-            <div class="hero-visual">
-                <!-- Abstract animated shapes -->
-                <div class="shape shape-1"></div>
-                <div class="shape shape-2"></div>
-                <div class="shape shape-3"></div>
-            </div>
-        </section>
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+    <div class="mobile-drawer-inner">
+      <div class="mobile-drawer-header">
+        <span class="brand-text">ABHINAV<span class="brand-dot">.</span></span>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Close navigation menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+      <ul class="mobile-nav-list">
+        <li><a href="#about" class="mobile-nav-link" data-section="about"><span>01</span> About</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-section="skills"><span>02</span> Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-section="projects"><span>03</span> Projects</a></li>
+        <li><a href="#experience" class="mobile-nav-link" data-section="experience"><span>04</span> Experience</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span>05</span> Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <p class="mono-meta">Kathmandu, Nepal &middot; UTC+5:45</p>
+        <a href="mailto:abhinavbhattarai16@gmail.com" class="mobile-email">abhinavbhattarai16@gmail.com</a>
+      </div>
+    </div>
+  </div>
 
-        <!-- About Section -->
-        <section id="about" class="about-section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="tag">About Me</span>
-                    <h2> creative & detail-oriented</h2>
-                </div>
-                <div class="about-content-text"
-                    style="text-align: center; max-width: 800px; margin: 0 auto 3rem auto; color: var(--text-secondary); line-height: 1.8; font-size: 1.1rem;">
-                    <p>I am a creative and detail-oriented individual from Nepal with experience in portfolio website
-                        development, digital projects, and visual content creation. I am skilled in building websites
-                        using HTML/CSS and interested in combining technical skills with creative expression.</p>
-                </div>
-                <!-- Highlight Grid -->
-                <div class="about-grid">
-                    <div class="about-card">
-                        <i class="fa-solid fa-code icon"></i>
-                        <h3>Web Development</h3>
-                        <p>Specializing in HTML, CSS, and creating structured, live-preview portfolio websites.</p>
-                    </div>
-                    <div class="about-card">
-                        <i class="fa-solid fa-camera icon"></i>
-                        <h3>Photography</h3>
-                        <p>Cinematic black-and-white fashion photography and visual arts.</p>
-                    </div>
-                    <div class="about-card">
-                        <i class="fa-solid fa-pen-nib icon"></i>
-                        <h3>Creative Writing</h3>
-                        <p>Composing Nepali poems and motivational song lyrics.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Projects & Skills -->
-        <section id="projects" class="skills-section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="tag">My Work</span>
-                    <h2>Projects & Skills</h2>
-                </div>
-
-                <div class="skills-wrapper" style="margin-bottom: 4rem;">
-                    <div class="skill-category">
-                        <h3>Technical Skills</h3>
-                        <div class="skill-bar" data-width="90%">
-                            <span>HTML5 Structure</span>
-                            <div class="bar">
-                                <div class="fill"></div>
-                            </div>
-                        </div>
-                        <div class="skill-bar" data-width="85%">
-                            <span>CSS3 Styling</span>
-                            <div class="bar">
-                                <div class="fill"></div>
-                            </div>
-                        </div>
-                        <div class="skill-bar" data-width="80%">
-                            <span>Live Server / Dev Tools</span>
-                            <div class="bar">
-                                <div class="fill"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Projects List -->
-                <div class="about-grid"> <!-- Reusing grid layout for projects -->
-                    <div class="about-card">
-                        <h3 style="margin-bottom:0.5rem">Portfolio Website</h3>
-                        <p>Developed and structured personal CV/portfolio with live project previews.</p>
-                    </div>
-                    <div class="about-card">
-                        <h3 style="margin-bottom:0.5rem">Fashion Photography</h3>
-                        <p>Cinematic black-and-white fashion photographs and visual storytelling.</p>
-                    </div>
-                    <div class="about-card">
-                        <h3 style="margin-bottom:0.5rem">Nepali Literature</h3>
-                        <p>Collection of Nepali poems and motivational song lyrics.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Contact Section -->
-        <section id="contact" class="contact-section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="tag">Get In Touch</span>
-                    <h2>Start The Conversation</h2>
-                </div>
-                <form class="contact-form">
-                    <div class="form-group">
-                        <input type="text" placeholder="Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Email" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea placeholder="Your Project / Inquiry" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn primary-btn">Send Message</button>
-                </form>
-            </div>
-        </section>
-        <!-- Certifications Section -->
-        <section id="certifications" class="certifications-section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="tag">Qualifications</span>
-                    <h2>Certifications & Achievements</h2>
-                </div>
-                <div class="cert-grid">
-                    <div class="cert-item">
-                        <img src="assets/images/canva certificate.jpeg" alt="Canva Certificate" loading="lazy">
-                        <h3>Canva Design Expert</h3>
-                    </div>
-                    <div class="cert-item">
-                        <img src="assets/images/certificate1.jpg.jpeg" alt="Certificate of Achievement" loading="lazy">
-                        <h3>Digital Achievement</h3>
-                    </div>
-                    <div class="cert-item">
-                        <img src="assets/images/certificate2.png.png" alt="Skills Certification" loading="lazy">
-                        <h3>Skills Mastery</h3>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    </main>
-
-    <footer>
-        <div class="footer-content">
-            <p>&copy; 2026 Abhinav Bhattarai. All Rights Reserved.</p>
-            <div class="socials">
-                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                <a href="#"><i class="fa-solid fa-envelope"></i></a>
-            </div>
+  <main id="main-content">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero" class="hero-section" aria-label="Introduction">
+      <!-- 3D WebGL Canvas + Graceful Static Fallback -->
+      <div class="hero-canvas-wrap" id="hero-canvas-wrap" aria-hidden="true">
+        <div class="hero-fallback-orb">
+          <div class="fallback-ring fallback-ring-1"></div>
+          <div class="fallback-ring fallback-ring-2"></div>
+          <div class="fallback-core"></div>
         </div>
-    </footer>
+        <canvas id="hero-3d-canvas"></canvas>
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
 
-    <!-- GSAP Libraries -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+      <div class="container hero-container">
+        <div class="hero-content">
+          <div class="availability-pill hero-stagger">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Available for Projects &middot; Kathmandu, Nepal</span>
+          </div>
 
-    <!-- Main Script -->
-    <script src="script.js"></script>
+          <p class="hero-identity hero-stagger">ABHINAV BHATTARAI</p>
+
+          <h1 class="hero-headline hero-stagger">
+            <span class="line-wrap"><span class="line-inner">I BUILD</span></span>
+            <span class="line-wrap"><span class="line-inner accent-gradient">DIGITAL</span></span>
+            <span class="line-wrap"><span class="line-inner">EXPERIENCES.</span></span>
+          </h1>
+
+          <p class="hero-tagline hero-stagger">
+            Developer by logic. Designer by imagination.
+          </p>
+
+          <p class="hero-subcopy hero-stagger">
+            Full Stack Developer &amp; Designer crafting responsive web applications, real-time interfaces, and clean digital products.
+          </p>
+
+          <div class="hero-cta-group hero-stagger">
+            <a href="#projects" class="btn btn-primary magnetic-btn" data-magnetic="0.28">
+              <span>Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary magnetic-btn" data-magnetic="0.22">
+              <span>Let's Talk</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue-text">Scroll</span>
+        <span class="scroll-cue-track" aria-hidden="true">
+          <span class="scroll-cue-thumb"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section id="about" class="section about-section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-eyebrow reveal-up">
+          <span class="eyebrow-index">01</span>
+          <span class="eyebrow-label">About</span>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-media reveal-up">
+            <div class="portrait-frame" data-parallax="0.06">
+              <picture>
+                <source srcset="assets/images/abhinav-portrait.webp" type="image/webp">
+                <img src="assets/images/abhinav-portrait.jpg" alt="Portrait of Abhinav Bhattarai, Full Stack Developer and Designer from Kathmandu, Nepal" width="900" height="1350" loading="lazy" decoding="async">
+              </picture>
+              <div class="portrait-overlay" aria-hidden="true"></div>
+              <div class="portrait-caption">
+                <span class="mono-meta">27.7172&deg; N, 85.3240&deg; E</span>
+                <span>Kathmandu, Nepal</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <h2 id="about-heading" class="section-title reveal-up">
+              Bridging <span class="accent-text">engineering rigor</span> with visual craft.
+            </h2>
+
+            <div class="about-prose reveal-up">
+              <p>
+                I'm <strong>Abhinav Bhattarai</strong>, a Full Stack Developer and Designer based in Kathmandu, Nepal, currently pursuing my Bachelor of Computer Applications (BCA).
+              </p>
+              <p>
+                I build practical, user-centered digital products across the stack—from TypeScript, React, and Next.js applications backed by PostgreSQL and Prisma to real-time WebSocket experiences, PHP/MySQL platforms, and expressive canvas-driven interfaces.
+              </p>
+              <p>
+                Alongside software engineering, my background in graphic design, digital marketing, SEO, photography, and creative writing shapes how I think about hierarchy, pacing, and clarity in every product I ship.
+              </p>
+            </div>
+
+            <div class="about-facts reveal-up">
+              <div class="fact-card">
+                <span class="fact-label">Location</span>
+                <strong class="fact-value">Kathmandu, Nepal</strong>
+              </div>
+              <div class="fact-card">
+                <span class="fact-label">Education</span>
+                <strong class="fact-value">BCA Undergraduate</strong>
+              </div>
+              <div class="fact-card">
+                <span class="fact-label">Internship</span>
+                <strong class="fact-value">Walkers Hive Pvt. Ltd. (2025)</strong>
+              </div>
+              <div class="fact-card">
+                <span class="fact-label">Focus</span>
+                <strong class="fact-value">Full-Stack &amp; UI Design</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="section skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-eyebrow reveal-up">
+              <span class="eyebrow-index">02</span>
+              <span class="eyebrow-label">Capabilities</span>
+            </div>
+            <h2 id="skills-heading" class="section-title reveal-up">
+              Verified <span class="accent-text">Technology</span> Stack.
+            </h2>
+          </div>
+          <p class="section-lead reveal-up">
+            Every skill listed here is backed by shipped repositories, internship work, or verified certifications.
+          </p>
+        </div>
+
+        <div class="skills-filter reveal-up" role="tablist" aria-label="Filter technologies by category">
+          <button type="button" class="filter-chip is-active" data-skill-filter="all" role="tab" aria-selected="true">All Domains</button>
+          <button type="button" class="filter-chip" data-skill-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button type="button" class="filter-chip" data-skill-filter="backend" role="tab" aria-selected="false">Backend</button>
+          <button type="button" class="filter-chip" data-skill-filter="databases" role="tab" aria-selected="false">Databases</button>
+          <button type="button" class="filter-chip" data-skill-filter="mobile" role="tab" aria-selected="false">Mobile Web</button>
+          <button type="button" class="filter-chip" data-skill-filter="tools" role="tab" aria-selected="false">Tools</button>
+          <button type="button" class="filter-chip" data-skill-filter="design" role="tab" aria-selected="false">Design &amp; SEO</button>
+        </div>
+
+        <div class="skills-constellation" id="skills-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section id="projects" class="section projects-section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-eyebrow reveal-up">
+              <span class="eyebrow-index">03</span>
+              <span class="eyebrow-label">Selected Works</span>
+            </div>
+            <h2 id="projects-heading" class="section-title reveal-up">
+              Featured <span class="accent-text">Projects</span>.
+            </h2>
+          </div>
+          <div class="projects-filter reveal-up" role="tablist" aria-label="Filter projects">
+            <button type="button" class="filter-chip is-active" data-project-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-chip" data-project-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+            <button type="button" class="filter-chip" data-project-filter="interactive" role="tab" aria-selected="false">Real-Time &amp; Interactive</button>
+            <button type="button" class="filter-chip" data-project-filter="php" role="tab" aria-selected="false">PHP &amp; CMS</button>
+          </div>
+        </div>
+
+        <!-- Featured Gallery with Real Repository Screenshots -->
+        <div class="featured-projects-grid" id="featured-projects-grid"></div>
+
+        <!-- Additional Verified Repositories Showcase -->
+        <div class="more-projects-block">
+          <div class="more-projects-header reveal-up">
+            <h3 class="subsection-title">More Shipped Applications</h3>
+            <p class="subsection-desc">Live deployments and full-stack builds from my GitHub portfolio—click any project to inspect its architecture and features.</p>
+          </div>
+          <div class="archive-projects-grid" id="archive-projects-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE & CERTIFICATIONS ==================== -->
+    <section id="experience" class="section experience-section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-eyebrow reveal-up">
+              <span class="eyebrow-index">04</span>
+              <span class="eyebrow-label">Background &amp; Credentials</span>
+            </div>
+            <h2 id="experience-heading" class="section-title reveal-up">
+              Experience &amp; <span class="accent-text">Timeline</span>.
+            </h2>
+          </div>
+          <p class="section-lead reveal-up">
+            Verified internship, academic path, and accredited certifications with original documentation.
+          </p>
+        </div>
+
+        <div class="timeline-wrapper">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timeline-progress"></div>
+          </div>
+          <div class="timeline-list" id="timeline-list"></div>
+        </div>
+
+        <div class="certificates-block">
+          <div class="certificates-header reveal-up">
+            <h3 class="subsection-title">Verified Certificates &amp; Recommendation</h3>
+            <p class="subsection-desc">Select any credential to inspect the full-resolution document.</p>
+          </div>
+          <div class="certificates-grid" id="certificates-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== GITHUB ACTIVITY SECTION ==================== -->
+    <section id="github" class="section github-section" aria-labelledby="github-heading">
+      <div class="container">
+        <div class="github-panel reveal-up">
+          <div class="github-panel-head">
+            <div>
+              <span class="eyebrow-label">Open Source &amp; Code</span>
+              <h2 id="github-heading" class="github-title">GitHub Activity</h2>
+              <p class="github-subtitle" id="github-status-text">
+                Public repositories and recent engineering work under <code>@abhinavopticproduct-sketch</code>.
+              </p>
+            </div>
+            <a href="https://github.com/abhinavopticproduct-sketch" target="_blank" rel="noopener noreferrer" class="btn btn-secondary magnetic-btn" data-magnetic="0.2">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+                <path d="M9 18c-4.51 2-5-2-7-2"/>
+              </svg>
+              <span>View GitHub Profile</span>
+            </a>
+          </div>
+
+          <div class="github-meta-row" id="github-meta-row">
+            <div class="gh-stat">
+              <span class="gh-stat-label">Handle</span>
+              <strong class="gh-stat-value">@abhinavopticproduct-sketch</strong>
+            </div>
+            <div class="gh-stat">
+              <span class="gh-stat-label">Public Repositories</span>
+              <strong class="gh-stat-value" id="gh-repo-count">17</strong>
+            </div>
+            <div class="gh-stat">
+              <span class="gh-stat-label">Primary Stack</span>
+              <strong class="gh-stat-value" id="gh-top-langs">TypeScript &middot; JavaScript &middot; PHP</strong>
+            </div>
+          </div>
+
+          <div class="github-repos-grid" id="github-repos-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-headline-wrap reveal-up">
+          <div class="section-eyebrow">
+            <span class="eyebrow-index">05</span>
+            <span class="eyebrow-label">Get In Touch</span>
+          </div>
+          <h2 id="contact-heading" class="contact-oversized">
+            LET'S CREATE SOMETHING <span class="accent-gradient">MEANINGFUL.</span>
+          </h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal-up">
+            <p class="contact-intro">
+              Open to software engineering internships, freelance full-stack builds, and creative web collaborations. Based in Kathmandu and available for remote teams worldwide.
+            </p>
+
+            <div class="contact-channels">
+              <div class="channel-card">
+                <span class="channel-label">Direct Email</span>
+                <div class="channel-row">
+                  <a href="mailto:abhinavbhattarai16@gmail.com" class="channel-value">abhinavbhattarai16@gmail.com</a>
+                  <button type="button" class="copy-btn" id="copy-email-btn" aria-label="Copy email address">
+                    <span id="copy-email-label">Copy</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="channel-card">
+                <span class="channel-label">Location &amp; Timezone</span>
+                <strong class="channel-value">Kathmandu, Nepal (GMT+5:45)</strong>
+                <span class="mono-meta" id="ktm-time">Local time: --:--</span>
+              </div>
+
+              <div class="channel-card">
+                <span class="channel-label">Verified Profiles</span>
+                <div class="social-links-row">
+                  <a href="https://github.com/abhinavopticproduct-sketch" target="_blank" rel="noopener noreferrer" class="social-pill">
+                    <span>GitHub</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                  <a href="mailto:abhinavbhattarai16@gmail.com" class="social-pill">
+                    <span>Email</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal-up">
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="field-group">
+                  <label for="contact-name">Your Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="Abhinav Bhattarai" autocomplete="name" required>
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+                <div class="field-group">
+                  <label for="contact-email">Email Address</label>
+                  <input type="email" id="contact-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                  <span class="field-error" id="error-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="contact-subject">Project or Inquiry Type</label>
+                <input type="text" id="contact-subject" name="subject" placeholder="Full-Stack Web App / Collaboration / Role" required>
+                <span class="field-error" id="error-subject" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" rows="5" placeholder="Tell me about your project, timeline, or goals..." required></textarea>
+                <span class="field-error" id="error-message" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary magnetic-btn" id="contact-submit-btn" data-magnetic="0.2">
+                  <span id="submit-btn-text">Compose Email</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>
+                  </svg>
+                </button>
+                <span class="form-note">Opens your email client directly via <code>mailto:</code> (static site, no server storage).</span>
+              </div>
+
+              <div class="form-feedback" id="form-feedback" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="brand-logo"><span class="brand-text">ABHINAV<span class="brand-dot">.</span></span></a>
+        <p class="footer-meta">Kathmandu, Nepal &middot; Available for select projects &amp; engineering roles</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/abhinavopticproduct-sketch" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:abhinavbhattarai16@gmail.com">Email</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+      </div>
+
+      <p class="footer-copy">&copy; 2026 Abhinav Bhattarai.</p>
+    </div>
+  </footer>
+
+  <!-- ==================== PROJECT CASE STUDY MODAL ==================== -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="project-modal-close" aria-label="Close project details">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+        </svg>
+      </button>
+      <div class="modal-body" id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ==================== CERTIFICATE LIGHTBOX MODAL ==================== -->
+  <div class="modal-backdrop" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="modal-panel modal-panel-cert">
+      <button type="button" class="modal-close" id="cert-modal-close" aria-label="Close certificate preview">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+        </svg>
+      </button>
+      <div class="cert-modal-content">
+        <img id="cert-modal-img" alt="">
+        <div class="cert-modal-meta">
+          <h3 id="cert-modal-title"></h3>
+          <p id="cert-modal-issuer"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vendored GSAP + ScrollTrigger -->
+  <script src="assets/vendor/gsap.min.js" defer></script>
+  <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
+
+  <!-- Application Entry -->
+  <script type="module" src="script.js"></script>
 </body>
 
 </html>
