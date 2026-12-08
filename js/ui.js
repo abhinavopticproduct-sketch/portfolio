@@ -68,7 +68,7 @@ function renderFeaturedProjects(filter) {
     .map(
       (p, idx) => `
       <article class="project-feature-card project-card ${idx % 2 === 1 ? "is-reversed" : ""}">
-        <div class="project-media" data-open-project="${escapeHtml(p.id)}" role="button" tabindex="0" aria-label="Open case study for ${escapeHtml(p.title)}">
+        <div class="project-media" data-open-project="${escapeHtml(p.id)}" role="button" tabindex="0" aria-label="View details for ${escapeHtml(p.title)}">
           <picture>
             <source srcset="${escapeHtml(p.webp)}" type="image/webp">
             <img src="${escapeHtml(p.image)}" alt="${escapeHtml(p.imageAlt)}" loading="lazy" decoding="async">
@@ -87,10 +87,9 @@ function renderFeaturedProjects(filter) {
           </ul>
           <div class="project-actions">
             <button type="button" class="btn btn-primary btn-sm" data-open-project="${escapeHtml(p.id)}">
-              Case Study
+              Details
             </button>
             <a href="${escapeHtml(p.githubUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
-            ${p.liveUrl ? `<a href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Live Demo</a>` : ""}
           </div>
         </div>
       </article>
@@ -125,7 +124,6 @@ function renderArchiveProjects(filter) {
         <div class="project-actions">
           <button type="button" class="btn btn-secondary btn-sm" data-open-project="${escapeHtml(p.id)}">Details</button>
           <a href="${escapeHtml(p.githubUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code</a>
-          ${p.liveUrl ? `<a href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Live</a>` : ""}
         </div>
       </article>
     `
@@ -348,7 +346,6 @@ function initModals() {
 
       <div class="project-actions">
         <a href="${escapeHtml(project.githubUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">View Source on GitHub</a>
-        ${project.liveUrl ? `<a href="${escapeHtml(project.liveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Open Live Demo</a>` : ""}
       </div>
     `;
 
