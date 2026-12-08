@@ -22,11 +22,6 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="apple-touch-icon" href="assets/images/abhinav-portrait.jpg">
 
-  <!-- Typography: Syne (Display) + Plus Jakarta Sans (Body/UI) + JetBrains Mono (Technical) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
-
   <!-- Styles -->
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.replace('no-js', 'js');</script>
@@ -591,6 +586,47 @@
   </footer>
 
   <a href="#hero" class="back-top" aria-label="Back to top">↑</a>
+
+  <!-- ==================== GOOGLE AI ASSISTANT ==================== -->
+  <div class="assistant-widget" aria-label="Portfolio AI assistant">
+    <section id="assistant-panel" class="assistant-panel" aria-label="Chat with the portfolio assistant" hidden>
+      <header class="assistant-header">
+        <div class="assistant-avatar" aria-hidden="true">AI</div>
+        <div class="assistant-heading">
+          <h2>Ask about Abhinav</h2>
+          <p>Portfolio &amp; project assistant</p>
+        </div>
+        <button type="button" id="assistant-close" class="assistant-close" aria-label="Close assistant">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </header>
+      <div id="assistant-messages" class="assistant-messages" role="log" aria-live="polite">
+        <p class="assistant-message assistant-reply">Hi! I can answer questions about Abhinav's skills, projects, experience, and how to get in touch.</p>
+      </div>
+      <p id="assistant-status" class="assistant-status" role="status"></p>
+      <form id="assistant-form" class="assistant-form">
+        <label class="visually-hidden" for="assistant-input">Message the portfolio assistant</label>
+        <input id="assistant-input" name="message" type="text" maxlength="1000" placeholder="Ask about Abhinav..." autocomplete="off" required>
+        <button id="assistant-send" type="submit" aria-label="Send message">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/>
+          </svg>
+        </button>
+      </form>
+    </section>
+
+    <button type="button" id="assistant-toggle" class="assistant-toggle" aria-label="Open Google AI assistant" aria-expanded="false" aria-controls="assistant-panel">
+      <svg class="assistant-chat-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a4 4 0 0 1-4 4H8l-5 3V7a4 4 0 0 1 4-4h10a4 4 0 0 1 4 4Z"/>
+        <path d="M8 9h8M8 13h5"/>
+      </svg>
+      <svg class="assistant-close-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+      </svg>
+    </button>
+  </div>
 
   <!-- ==================== PROJECT CASE STUDY MODAL ==================== -->
   <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>
