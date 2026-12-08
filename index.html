@@ -7,7 +7,7 @@
   <title>Abhinav Bhattarai — Full Stack Developer &amp; Designer | Kathmandu, Nepal</title>
   <meta name="description" content="Portfolio of Abhinav Bhattarai, a Full Stack Developer and Designer based in Kathmandu, Nepal. Building responsive web applications, interactive digital experiences, and thoughtful interfaces.">
   <meta name="author" content="Abhinav Bhattarai">
-  <meta name="theme-color" content="#07070c">
+  <meta name="theme-color" content="#f5f5fa">
 
   <!-- Open Graph / Social Metadata -->
   <meta property="og:type" content="website">
@@ -46,11 +46,12 @@
   <header class="site-header" id="site-header">
     <nav class="navbar" aria-label="Primary Navigation">
       <a href="#hero" class="brand-logo" aria-label="Abhinav Bhattarai Home">
-        <span class="brand-text">ABHINAV<span class="brand-dot">.</span></span>
+        <span class="brand-text">AB<span class="brand-dot">.</span></span>
       </a>
 
       <div class="nav-pill" role="menubar">
         <span class="nav-indicator" aria-hidden="true"></span>
+        <a href="#hero" class="nav-link" data-section="hero" role="menuitem">Home</a>
         <a href="#about" class="nav-link" data-section="about" role="menuitem">About</a>
         <a href="#skills" class="nav-link" data-section="skills" role="menuitem">Skills</a>
         <a href="#projects" class="nav-link" data-section="projects" role="menuitem">Projects</a>
@@ -86,11 +87,12 @@
         </button>
       </div>
       <ul class="mobile-nav-list">
-        <li><a href="#about" class="mobile-nav-link" data-section="about"><span>01</span> About</a></li>
-        <li><a href="#skills" class="mobile-nav-link" data-section="skills"><span>02</span> Skills</a></li>
-        <li><a href="#projects" class="mobile-nav-link" data-section="projects"><span>03</span> Projects</a></li>
-        <li><a href="#experience" class="mobile-nav-link" data-section="experience"><span>04</span> Experience</a></li>
-        <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span>05</span> Contact</a></li>
+        <li><a href="#hero" class="mobile-nav-link" data-section="hero"><span>01</span> Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about"><span>02</span> About</a></li>
+        <li><a href="#skills" class="mobile-nav-link" data-section="skills"><span>03</span> Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link" data-section="projects"><span>04</span> Projects</a></li>
+        <li><a href="#experience" class="mobile-nav-link" data-section="experience"><span>05</span> Experience</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span>06</span> Contact</a></li>
       </ul>
       <div class="mobile-drawer-footer">
         <p class="mono-meta">Kathmandu, Nepal &middot; UTC+5:45</p>
@@ -114,38 +116,64 @@
       <div class="hero-scrim" aria-hidden="true"></div>
 
       <div class="container hero-container">
-        <div class="hero-content">
-          <div class="availability-pill hero-stagger">
-            <span class="status-dot" aria-hidden="true"></span>
-            <span>Available for Projects &middot; Kathmandu, Nepal</span>
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="availability-pill hero-stagger">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Available for Projects &middot; Kathmandu, Nepal</span>
+            </div>
+
+            <p class="hero-identity hero-stagger">HELLO, I'M</p>
+
+            <h1 class="hero-headline hero-stagger">
+              <span class="line-wrap"><span class="line-inner">ABHINAV</span></span>
+              <span class="line-wrap"><span class="line-inner accent-gradient">BHATTARAI</span></span>
+            </h1>
+
+            <p class="hero-tagline hero-stagger">Full Stack Developer &amp; Creative Technologist</p>
+
+            <p class="hero-subcopy hero-stagger">
+              Building practical digital experiences with logic, creativity and purpose. I create responsive applications, real-time interfaces and thoughtful user experiences.
+            </p>
+
+            <div class="hero-cta-group hero-stagger">
+              <a href="#projects" class="btn btn-primary magnetic-btn" data-magnetic="0.28">
+                <span>Explore My Work</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+                </svg>
+              </a>
+              <a href="assets/Abhinav_Bhattarai_(CV).pdf" class="btn btn-secondary magnetic-btn" data-magnetic="0.22" download>
+                <span>Download CV</span>
+              </a>
+            </div>
+
+            <div class="hero-tools hero-stagger" aria-label="Tools and technologies">
+              <span class="hero-tools-label">TOOLS &amp; TECHNOLOGIES</span>
+              <span class="tool-mini">HTML</span>
+              <span class="tool-mini">CSS</span>
+              <span class="tool-mini">JS</span>
+              <span class="tool-mini">React</span>
+              <span class="tool-mini">PHP</span>
+              <span class="tool-mini">MySQL</span>
+            </div>
           </div>
 
-          <p class="hero-identity hero-stagger">ABHINAV BHATTARAI</p>
-
-          <h1 class="hero-headline hero-stagger">
-            <span class="line-wrap"><span class="line-inner">I BUILD</span></span>
-            <span class="line-wrap"><span class="line-inner accent-gradient">DIGITAL</span></span>
-            <span class="line-wrap"><span class="line-inner">EXPERIENCES.</span></span>
-          </h1>
-
-          <p class="hero-tagline hero-stagger">
-            Developer by logic. Designer by imagination.
-          </p>
-
-          <p class="hero-subcopy hero-stagger">
-            Full Stack Developer &amp; Designer crafting responsive web applications, real-time interfaces, and clean digital products.
-          </p>
-
-          <div class="hero-cta-group hero-stagger">
-            <a href="#projects" class="btn btn-primary magnetic-btn" data-magnetic="0.28">
-              <span>Explore My Work</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
-              </svg>
-            </a>
-            <a href="#contact" class="btn btn-secondary magnetic-btn" data-magnetic="0.22">
-              <span>Let's Talk</span>
-            </a>
+          <div class="hero-visual" aria-label="Portrait and 3D artwork">
+            <div class="portrait-orbit" data-parallax="0.06">
+              <picture>
+                <source srcset="assets/images/abhinav-portrait.webp" type="image/webp">
+                <img src="assets/images/abhinav-portrait.jpg" alt="Abhinav Bhattarai, Full Stack Developer from Kathmandu" width="900" height="1350" fetchpriority="high" decoding="async">
+              </picture>
+            </div>
+            <div class="floating-card floating-card-top">
+              <div class="floating-card-icon">AB</div>
+              <div><strong>Creative Developer</strong><span>Kathmandu, Nepal</span></div>
+            </div>
+            <div class="floating-card floating-card-bottom">
+              <div class="floating-card-icon">+</div>
+              <div><strong>Full-Stack Focus</strong><span>Web &amp; interactive apps</span></div>
+            </div>
           </div>
         </div>
       </div>
@@ -188,13 +216,13 @@
 
             <div class="about-prose reveal-up">
               <p>
-                I'm <strong>Abhinav Bhattarai</strong>, a BCA graduate and Full Stack Developer based in Kathmandu, Nepal. I completed my Bachelor of Computer Applications at Tribhuvan University from 2021 to 2026.
+                I'm <strong>Abhinav Bhattarai</strong>, a Full Stack Developer and Designer based in Kathmandu, Nepal, currently pursuing my Bachelor of Computer Applications (BCA).
               </p>
               <p>
                 I build practical, user-centered digital products across the stack—from TypeScript, React, and Next.js applications backed by PostgreSQL and Prisma to real-time WebSocket experiences, PHP/MySQL platforms, and expressive canvas-driven interfaces.
               </p>
               <p>
-                Alongside software engineering, I bring experience in graphic design, video editing, digital marketing, SEO, and AI-assisted development. I value clear communication, analytical problem-solving, adaptability, and thoughtful collaboration.
+                Alongside software engineering, my background in graphic design, digital marketing, SEO, photography, and creative writing shapes how I think about hierarchy, pacing, and clarity in every product I ship.
               </p>
             </div>
 
@@ -205,7 +233,7 @@
               </div>
               <div class="fact-card">
                 <span class="fact-label">Education</span>
-                <strong class="fact-value">BCA Graduate · Tribhuvan University</strong>
+                <strong class="fact-value">BCA Undergraduate</strong>
               </div>
               <div class="fact-card">
                 <span class="fact-label">Internship</span>
@@ -213,14 +241,51 @@
               </div>
               <div class="fact-card">
                 <span class="fact-label">Focus</span>
-                <strong class="fact-value">Nepali · English · Hindi</strong>
-              </div>
-              <div class="fact-card">
-                <span class="fact-label">Professional Focus</span>
-                <strong class="fact-value">Full-Stack, UI &amp; Digital Creative</strong>
+                <strong class="fact-value">Full-Stack &amp; UI Design</strong>
               </div>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SERVICES ==================== -->
+    <section class="section services-section" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-eyebrow reveal-up">
+              <span class="eyebrow-index">02</span>
+              <span class="eyebrow-label">What I Do</span>
+            </div>
+            <h2 id="services-heading" class="section-title reveal-up">Areas I <span class="accent-text">Work In</span>.</h2>
+          </div>
+        </div>
+        <div class="services-grid">
+          <article class="service-card reveal-up">
+            <span class="service-icon">FE</span>
+            <h3>Frontend Development</h3>
+            <p>Responsive, accessible interfaces with React, Next.js, TypeScript and thoughtful interactions.</p>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-card reveal-up">
+            <span class="service-icon">BE</span>
+            <h3>Backend Development</h3>
+            <p>Application logic, REST APIs, authentication flows and server-side functionality.</p>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-card reveal-up">
+            <span class="service-icon">DB</span>
+            <h3>Database &amp; Applications</h3>
+            <p>Structured MySQL and PostgreSQL systems for practical, reliable software applications.</p>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
+          <article class="service-card reveal-up">
+            <span class="service-icon">UI</span>
+            <h3>UI/UX &amp; Interactions</h3>
+            <p>Intuitive interfaces, clear visual hierarchy and polished web experiences.</p>
+            <span class="service-arrow" aria-hidden="true">↗</span>
+          </article>
         </div>
       </div>
     </section>
@@ -285,9 +350,31 @@
         <div class="more-projects-block">
           <div class="more-projects-header reveal-up">
             <h3 class="subsection-title">More Shipped Applications</h3>
-            <p class="subsection-desc">More full-stack builds from my GitHub portfolio—open a project to inspect its architecture and features.</p>
+            <p class="subsection-desc">Live deployments and full-stack builds from my GitHub portfolio—click any project to inspect its architecture and features.</p>
           </div>
           <div class="archive-projects-grid" id="archive-projects-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== DEVELOPMENT PROCESS ==================== -->
+    <section class="section process-section" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-eyebrow reveal-up">
+              <span class="eyebrow-index">04</span>
+              <span class="eyebrow-label">My Process</span>
+            </div>
+            <h2 id="process-heading" class="section-title reveal-up">How I Build <span class="accent-text">Digital Products</span>.</h2>
+          </div>
+        </div>
+        <div class="process-grid">
+          <article class="process-card reveal-up"><span class="process-number">01</span><h3>Discover</h3><p>Understand the problem, requirements and user needs.</p></article>
+          <article class="process-card reveal-up"><span class="process-number">02</span><h3>Plan</h3><p>Define features, architecture and implementation strategy.</p></article>
+          <article class="process-card reveal-up"><span class="process-number">03</span><h3>Design</h3><p>Create the interface, visual hierarchy and user experience.</p></article>
+          <article class="process-card reveal-up"><span class="process-number">04</span><h3>Develop</h3><p>Build the frontend, backend and database functionality.</p></article>
+          <article class="process-card reveal-up"><span class="process-number">05</span><h3>Test &amp; Refine</h3><p>Test, improve performance and prepare a reliable deployment.</p></article>
         </div>
       </div>
     </section>
@@ -323,6 +410,26 @@
             <p class="subsection-desc">Select any credential to inspect the full-resolution document.</p>
           </div>
           <div class="certificates-grid" id="certificates-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== VALUES ==================== -->
+    <section class="section values-section" aria-labelledby="values-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <div class="section-eyebrow reveal-up">
+              <span class="eyebrow-index">06</span>
+              <span class="eyebrow-label">My Values</span>
+            </div>
+            <h2 id="values-heading" class="section-title reveal-up">How I <span class="accent-text">Work</span>.</h2>
+          </div>
+        </div>
+        <div class="values-grid">
+          <article class="value-card reveal-up"><span class="value-index">01</span><h3>Continuous Learning</h3><p>I keep strengthening my skills through new technologies, practical projects and verified training.</p></article>
+          <article class="value-card reveal-up"><span class="value-index">02</span><h3>Problem Solving</h3><p>I turn complex requirements into clear, maintainable solutions through logic and iteration.</p></article>
+          <article class="value-card reveal-up"><span class="value-index">03</span><h3>Thoughtful Development</h3><p>I balance reliable engineering with usability, visual clarity and genuine user needs.</p></article>
         </div>
       </div>
     </section>
@@ -464,37 +571,6 @@
     </section>
   </main>
 
-  <!-- ==================== GOOGLE AI ASSISTANT ==================== -->
-  <div class="assistant-widget" id="assistant-widget">
-    <section class="assistant-panel" id="assistant-panel" aria-labelledby="assistant-title" hidden>
-      <header class="assistant-header">
-        <div class="assistant-avatar" aria-hidden="true">AI</div>
-        <div class="assistant-heading">
-          <h2 id="assistant-title">Abhinav's AI</h2>
-          <p>Google Gemini · Portfolio assistant</p>
-        </div>
-        <button type="button" class="assistant-close" id="assistant-close" aria-label="Close assistant">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m18 6-12 12M6 6l12 12"/></svg>
-        </button>
-      </header>
-      <div class="assistant-messages" id="assistant-messages" role="log" aria-live="polite" aria-relevant="additions text">
-        <p class="assistant-message assistant-reply">Hi, I'm Abhinav's AI assistant. Ask me about his projects, skills, or experience.</p>
-      </div>
-      <p class="assistant-status" id="assistant-status" aria-live="polite"></p>
-      <form class="assistant-form" id="assistant-form">
-        <label class="visually-hidden" for="assistant-input">Message the AI assistant</label>
-        <input id="assistant-input" name="message" type="text" maxlength="1000" placeholder="Ask about my work..." autocomplete="off" required>
-        <button type="submit" id="assistant-send" aria-label="Send message">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
-        </button>
-      </form>
-    </section>
-    <button type="button" class="assistant-toggle" id="assistant-toggle" aria-label="Open Google AI assistant" aria-controls="assistant-panel" aria-expanded="false" title="Ask Abhinav's AI">
-      <svg class="assistant-chat-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5Z"/></svg>
-      <svg class="assistant-close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m18 6-12 12M6 6l12 12"/></svg>
-    </button>
-  </div>
-
   <!-- ==================== FOOTER ==================== -->
   <footer class="site-footer">
     <div class="container footer-inner">
@@ -513,6 +589,8 @@
       <p class="footer-copy">&copy; 2026 Abhinav Bhattarai.</p>
     </div>
   </footer>
+
+  <a href="#hero" class="back-top" aria-label="Back to top">↑</a>
 
   <!-- ==================== PROJECT CASE STUDY MODAL ==================== -->
   <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>

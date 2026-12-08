@@ -49,7 +49,7 @@ export async function initHero3D() {
   renderer.toneMappingExposure = 1.15;
 
   const scene = new THREE.Scene();
-  scene.fog = new THREE.FogExp2(0x07070c, 0.065);
+  scene.fog = new THREE.FogExp2(0xf5f5fa, 0.065);
 
   const camera = new THREE.PerspectiveCamera(42, wrap.clientWidth / Math.max(1, wrap.clientHeight), 0.1, 60);
   camera.position.set(0, 0, isMobile ? 8.2 : 6.8);
@@ -88,7 +88,7 @@ export async function initHero3D() {
   // 1. Central Refractive Glass Polyhedron + Crisp Faceted Edge Lattice
   const coreGeo = new THREE.IcosahedronGeometry(1.16, isMobile ? 0 : 1);
   const coreMat = new THREE.MeshPhysicalMaterial({
-    color: 0x1e2240,
+    color: 0xdddff8,
     metalness: 0.15,
     roughness: 0.08,
     clearcoat: 1,

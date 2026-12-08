@@ -90,6 +90,7 @@ function renderFeaturedProjects(filter) {
               Case Study
             </button>
             <a href="${escapeHtml(p.githubUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+            ${p.liveUrl ? `<a href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Live Demo</a>` : ""}
           </div>
         </div>
       </article>
@@ -124,6 +125,7 @@ function renderArchiveProjects(filter) {
         <div class="project-actions">
           <button type="button" class="btn btn-secondary btn-sm" data-open-project="${escapeHtml(p.id)}">Details</button>
           <a href="${escapeHtml(p.githubUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Code</a>
+          ${p.liveUrl ? `<a href="${escapeHtml(p.liveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Live</a>` : ""}
         </div>
       </article>
     `
@@ -174,6 +176,8 @@ export function initInteractiveUI() {
   initFilters();
   initModals();
   initContactControls();
+  const year = document.querySelector(".footer-copy");
+  if (year) year.textContent = `© ${new Date().getFullYear()} Abhinav Bhattarai.`;
 }
 
 function initNavbarAndDrawer() {
@@ -344,6 +348,7 @@ function initModals() {
 
       <div class="project-actions">
         <a href="${escapeHtml(project.githubUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">View Source on GitHub</a>
+        ${project.liveUrl ? `<a href="${escapeHtml(project.liveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Open Live Demo</a>` : ""}
       </div>
     `;
 

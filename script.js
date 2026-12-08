@@ -17,9 +17,9 @@ const resetPageScroll = () => {
   const rootElement = document.documentElement;
   const originalScrollBehavior = rootElement.style.scrollBehavior;
   rootElement.style.scrollBehavior = "auto";
-  window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+  window.scrollTo({ top: 0, left: 0, behavior: "auto" });
   requestAnimationFrame(() => {
-    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    window.scrollTo({ top: 0, left: 0, behavior: "auto" });
     rootElement.style.scrollBehavior = originalScrollBehavior;
   });
 };
