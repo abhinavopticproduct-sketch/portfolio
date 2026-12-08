@@ -35,7 +35,7 @@ function renderSkills(filter) {
   grid.innerHTML = groups
     .map(
       (group) => `
-      <article class="skill-group-card">
+      <article class="skill-group-card glass-card">
         <div class="skill-group-head">
           <h3 class="skill-group-title">${escapeHtml(group.title)}</h3>
           <span class="skill-group-count">${group.items.length} tools</span>
@@ -67,7 +67,7 @@ function renderFeaturedProjects(filter) {
   grid.innerHTML = items
     .map(
       (p, idx) => `
-      <article class="project-feature-card ${idx % 2 === 1 ? "is-reversed" : ""}">
+      <article class="project-feature-card project-card ${idx % 2 === 1 ? "is-reversed" : ""}">
         <div class="project-media" data-open-project="${escapeHtml(p.id)}" role="button" tabindex="0" aria-label="Open case study for ${escapeHtml(p.title)}">
           <picture>
             <source srcset="${escapeHtml(p.webp)}" type="image/webp">
@@ -111,7 +111,7 @@ function renderArchiveProjects(filter) {
   grid.innerHTML = items
     .map(
       (p) => `
-      <article class="archive-card">
+      <article class="archive-card glass-card">
         <div>
           <div class="archive-card-head">
             <span class="project-category-label">${escapeHtml(p.categoryLabel)}</span>
@@ -139,7 +139,7 @@ function renderTimeline() {
 
   list.innerHTML = TIMELINE_ITEMS.map(
     (item) => `
-      <article class="timeline-item reveal-up">
+      <article class="timeline-item glass-card reveal-up">
         <div class="timeline-head">
           <h3 class="timeline-role">${escapeHtml(item.role)}</h3>
           <span class="timeline-period">${escapeHtml(item.period)}</span>
